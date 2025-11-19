@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css">
+    <script src="./prog.js"defer></script>
+    <title>Custo perfume</title>
+</head>
+<body>
+    <header></header>
+    <main>
+
+    <h1>Cálculo de custo de perfume</h1><br><br>
+
+    <select id="tipo">
+        <option value="frasco">Frasco</option>
+        <option value="tanque">Tanque</option>
+    </select>
+
+    <hr>
+
+    <!-- cilindro -->
+
+    <label for="alturaCil">Digite a altura do cilíndro</label><br><br>
+    <input type="text" id="alturaCil" placeholder="Digite aqui..."><br><br>
+
+    <label for="raio">digite o raio do cilíndro</label><br><br>
+    <input type="text" id="raio" placeholder="Digite aqui..."><br><br>
+
+    <hr>
+
+    <!-- calota -->
+
+    <label for="alturaCalota">digite a altura da calota</label><br><br>
+    <input type="text" id="alturaCalota" placeholder="Digite aqui..."><br><br>
+
+    <hr>
+
+    <!-- tanque -->
+
+    <label for="comprimento">Digite o comprimento do tanque</label><br><br>
+    <input type="text" id="comprimento" placeholder="Digite aqui..."><br><br>
+
+    <label for="altura">digite a altura do tanque</label><br><br>
+    <input type="text" id="altura" placeholder="Digite aqui..."><br><br>
+
+    <label for="largura">digite a largura do tanque</label><br><br>
+    <input type="text" id="largura" placeholder="Digite aqui..."><br><br>
+
+    <hr>
+
+    <button onclick="principal()">Calcular</button><br><br>
+    <div id="resposta"></div>
+    
+    </main>
+
+    <br><br>
+
+    <footer>
+        <small>By &copy;Carlos</small>
+    </footer>
+</body>
+</html>
